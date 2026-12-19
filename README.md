@@ -1,12 +1,18 @@
 # Ketan Jadhav
 
-**Founder and CEO, [Samcom Technologies](https://www.samcomtechnologies.com)** | VoIP engineering and AI voice agents | Ahmedabad, India
+**Founder & CEO | Lead Architect | Lead Solutions Expert** at [Samcom Technologies](https://www.samcomtechnologies.com), Ahmedabad, India
 
-I have spent more than 20 years building phone systems: PBXs, SIP routing and call centre platforms on Asterisk, FreeSWITCH and Kamailio. Since 2023 my team has also built the AI voice agents that answer on them.
+I am a hands-on VoIP architect with more than 20 years in telephony. I design PBXs, SIP routing and call centre platforms on Asterisk, FreeSWITCH, Kamailio and OpenSIPS, and the AI voice agents that answer on them.
 
 Samcom Technologies has been in business since 2012, with 1,000+ projects delivered for 120+ clients in 30+ countries.
 
-[Projects](#selected-projects) | [Skills](#skills) | [Products](#our-products) | [Open source](#open-source) | [Contact](#get-in-touch)
+[What I do](#what-i-do) | [Projects](#selected-projects) | [Skills](#skills) | [Products](#our-products) | [Open source](#open-source) | [Contact](#get-in-touch)
+
+## What I do
+
+- **Architecture:** I design the whole call path, from carrier and SIP proxy to media server, speech recognition, language model, voice and CRM, including failover and high availability.
+- **Solutions:** I turn a business requirement into a working design: which platform, which carrier, which AI stack, and how it connects to the systems already in place.
+- **Hands-on engineering:** I troubleshoot at SIP and RTP packet level: one-way audio, NAT traversal, codec mismatches and carrier interoperability.
 
 ## Selected projects
 
@@ -43,8 +49,6 @@ More projects are in the [Samcom portfolio](https://www.samcomtechnologies.com/p
 | **Programming** | Python, TypeScript, JavaScript, Node.js, PHP, Laravel, React, Next.js |
 | **Data and infrastructure** | PostgreSQL, MySQL, Redis, Docker, Linux, AWS, Grafana |
 | **Integrations** | Odoo, Salesforce, HubSpot, GoHighLevel, Shopify, WhatsApp, HL7 FHIR |
-
-I also troubleshoot calls at packet level: one-way audio, NAT traversal, codec mismatches and carrier interoperability.
 
 ## Our products
 
